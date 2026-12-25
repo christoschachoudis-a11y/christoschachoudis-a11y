@@ -4,8 +4,9 @@
 
 **Μαθηματικός Ειδικής Αγωγής · Επιμορφωτής (ΕΚΔΔΑ · ΙΕΠ · eTwinning) · Υποψήφιος Διδάκτορας**
 
+[![Website](https://img.shields.io/badge/Ιστοσελίδα-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chchachoudis.sites.sch.gr/)
+[![Blog](https://img.shields.io/badge/Ιστολόγιο-1D4ED8?style=for-the-badge&logo=rss&logoColor=white)](https://blogs.sch.gr/chchachoudis/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/christos-chachoudis-b99273134/)
-[![Blog](https://img.shields.io/badge/Επαγγελματικό_Ιστολόγιο-1D4ED8?style=for-the-badge&logo=rss&logoColor=white)](https://blogs.sch.gr/chchachoudis/)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:christos.chachoudis@gmail.com)
 
 </div>
@@ -62,11 +63,6 @@ I am a **Special Education Mathematician** (teaching since 1998), **Adult Educat
 My research focuses on **System Dynamics**, **Mathematical Modeling**, **Fuzzy Cognitive Maps (FCMs)**, and decision-support tools applied to Greek small-scale coastal fisheries. In education, I focus on **Inclusive & Special Education (a11y)**, **Mathematics & STEAM**, **Blended Learning**, and the pedagogical use of **AI in Education**.
 
 </details>
-
-<!--
-**christoschachoudis-a11y/christoschachoudis-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
 - 🌱 I’m currently learning ...
